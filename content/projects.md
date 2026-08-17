@@ -1,23 +1,28 @@
 ---
-title: 'Projects'
+title: 'Robotics Projects'
 date: 2024-05-19
 type: landing
 
 design:
-  # Section spacing
   spacing: '5rem'
 
-# Page sections
 sections:
+  - block: markdown
+    content:
+      title: 'Selected Robotics Work'
+      text: |-
+        Projects across **robot learning, manipulation, assistive robotics, multimodal perception, and robot teleoperation**. My recent work emphasizes real-robot learning systems and reliable VLA policies.
+    design:
+      columns: '1'
+
   - block: collection
     content:
-      title: Selected Projects
-      text: I enjoy making things. Here are a selection of projects that I have worked on over the years.
+      title: Projects
       filters:
         folders:
           - project
     design:
       view: article-grid
       fill_image: false
-      columns: 3
+      columns: 2
 ---

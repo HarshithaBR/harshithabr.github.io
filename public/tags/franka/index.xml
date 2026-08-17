@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Franka | Harshitha B R</title>
+    <link>http://localhost:1313/tags/franka/</link>
+      <atom:link href="http://localhost:1313/tags/franka/index.xml" rel="self" type="application/rss+xml" />
+    <description>Franka</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 01 Apr 2025 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/icon_hu68170e94a17a2a43d6dcb45cf0e8e589_3079_512x512_fill_lanczos_center_3.png</url>
+      <title>Franka</title>
+      <link>http://localhost:1313/tags/franka/</link>
+    </image>
+    
+    <item>
+      <title>Learning from Demonstration on Stretch &amp; Franka</title>
+      <link>http://localhost:1313/project/robot-demonstration/</link>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/project/robot-demonstration/</guid>
+      <description>&lt;p&gt;Built an &lt;strong&gt;RGB-D visual-servoing and gesture-based demonstration system&lt;/strong&gt; for the Hello Robot Stretch using 3D hand tracking and reactive control, and extended the system to &lt;strong&gt;Franka Research 3&lt;/strong&gt;. Collected multimodal robot trajectories and developed preprocessing, replay, and policy-training pipelines for learning from demonstration.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

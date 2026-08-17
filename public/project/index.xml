@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Projects | Harshitha B R</title>
+    <link>http://localhost:1313/project/</link>
+      <atom:link href="http://localhost:1313/project/index.xml" rel="self" type="application/rss+xml" />
+    <description>Projects</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/icon_hu68170e94a17a2a43d6dcb45cf0e8e589_3079_512x512_fill_lanczos_center_3.png</url>
+      <title>Projects</title>
+      <link>http://localhost:1313/project/</link>
+    </image>
+    
+    <item>
+      <title>SAFECAST — Robust Failure Detection for VLA Policies</title>
+      <link>http://localhost:1313/project/safecast/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/project/safecast/</guid>
+      <description>&lt;p&gt;Developed a runtime failure-detection framework for Vision-Language-Action robot policies using perturbation-augmented hidden-state probes and conformal calibration. Evaluated &lt;strong&gt;π₀, π₀-FAST, and OpenVLA&lt;/strong&gt; under visual, language, and initial-state distribution shifts across simulation and real-world manipulation.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Learning from Demonstration on Stretch &amp; Franka</title>
+      <link>http://localhost:1313/project/robot-demonstration/</link>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/project/robot-demonstration/</guid>
+      <description>&lt;p&gt;Built an &lt;strong&gt;RGB-D visual-servoing and gesture-based demonstration system&lt;/strong&gt; for the Hello Robot Stretch using 3D hand tracking and reactive control, and extended the system to &lt;strong&gt;Franka Research 3&lt;/strong&gt;. Collected multimodal robot trajectories and developed preprocessing, replay, and policy-training pipelines for learning from demonstration.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Collision-Aware Trajectory Optimization for Plant Manipulation</title>
+      <link>http://localhost:1313/project/plant-manipulation/</link>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/project/plant-manipulation/</guid>
+      <description>&lt;p&gt;Developed collision-aware trajectory optimization for robotic target retrieval and compared it with an inverse-kinematics baseline, improving end-effector goal-reaching success by &lt;strong&gt;2%+&lt;/strong&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Robot-Assisted Dressing — PhyRC Challenge</title>
+      <link>http://localhost:1313/project/assistive-dressing/</link>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/project/assistive-dressing/</guid>
+      <description>&lt;p&gt;Developed robot-learning methods for &lt;strong&gt;assistive dressing&lt;/strong&gt; using segmented point clouds and human pose to maximize garment coverage over the arm. The system achieved the &lt;strong&gt;highest Phase-1 score&lt;/strong&gt; in the Cornell PhyRC Assistive Dressing Challenge and advanced to Phase 2.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Mixed-Reality Teleoperation for Robotic Welding</title>
+      <link>http://localhost:1313/project/xr-teleoperation/</link>
+      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/project/xr-teleoperation/</guid>
+      <description>&lt;p&gt;Built a mixed-reality teleoperation interface for defining robotic welding trajectories on Microsoft HoloLens. Used regression-based coordinate mapping between mixed-reality space and the robot workspace, executed remote welding paths, and compared the MR interface with a VR counterpart.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

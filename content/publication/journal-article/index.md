@@ -34,7 +34,7 @@ tags:
 - Semantic Segmentation
 - Convolutional Neural Network (CNN)
 
-featured: True
+featured: false
 
 # links:
 # - name: ""

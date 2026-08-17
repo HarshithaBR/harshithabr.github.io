@@ -1,1 +1,163 @@
 <script async defer src="https://buttons.github.io/buttons.js"></script>
+<style>
+  :root {
+    --gt-navy: #003057;
+    --gt-navy-deep: #001B30;
+    --gt-gold: #B3A369;
+    --gt-gold-medium: #A4925A;
+    --gt-gold-dark: #857437;
+    --gt-ivory: #F9F6E5;
+    --gt-white: #FFFFFF;
+    --gt-ink: #18212A;
+  }
+
+  html { scroll-behavior: smooth; }
+  body { letter-spacing: -0.006em; }
+
+  /* Georgia Tech inspired navigation */
+  header, nav {
+    border-bottom-color: rgba(179, 163, 105, .28) !important;
+  }
+
+  header a:hover, nav a:hover {
+    color: var(--gt-gold-dark) !important;
+  }
+
+  /* Hero: Navy base with the navy/gold topographic artwork. */
+  .portfolio-hero {
+    min-height: 76vh;
+    display: flex;
+    align-items: center;
+    background-color: var(--gt-navy-deep) !important;
+  }
+
+  .portfolio-hero h1 {
+    letter-spacing: -0.035em;
+    line-height: 1.02;
+    color: var(--gt-white) !important;
+  }
+
+  .portfolio-hero p,
+  .portfolio-hero .text-muted,
+  .portfolio-hero span {
+    color: rgba(255,255,255,.90);
+  }
+
+  .portfolio-hero a:not(.btn) {
+    color: var(--gt-white) !important;
+    text-decoration-color: var(--gt-gold) !important;
+    text-underline-offset: .18em;
+  }
+
+  /* Call-to-action buttons: official GT web guidance uses Tech Gold. */
+  .portfolio-hero .btn,
+  a.btn-primary,
+  button.btn-primary {
+    background: var(--gt-gold) !important;
+    border-color: var(--gt-gold) !important;
+    color: #222 !important;
+    box-shadow: 0 7px 22px rgba(0, 48, 87, .18);
+  }
+
+  .portfolio-hero .btn:hover,
+  a.btn-primary:hover,
+  button.btn-primary:hover {
+    background: #BFB37C !important;
+    border-color: #BFB37C !important;
+    color: #111 !important;
+    transform: translateY(-1px);
+  }
+
+  /* Main content */
+  .research-glance .prose,
+  .more-links .prose {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .research-glance strong { font-weight: 700; color: var(--gt-navy); }
+
+  .research-glance h2,
+  .featured-projects > div > h2,
+  .selected-publications > div > h2,
+  .more-links h2 {
+    color: var(--gt-navy) !important;
+  }
+
+  /* Links use navy by default; darker gold on hover for accessible contrast. */
+  main a:not(.btn) {
+    color: var(--gt-navy);
+    text-decoration-color: rgba(179,163,105,.8);
+    text-decoration-thickness: .08em;
+    text-underline-offset: .16em;
+  }
+  main a:not(.btn):hover { color: var(--gt-gold-dark); }
+
+  /* Project cards */
+  .featured-projects article,
+  .featured-projects .card,
+  .selected-publications article {
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+
+  .featured-projects article,
+  .featured-projects .card {
+    border-top: 3px solid var(--gt-gold) !important;
+  }
+
+  .featured-projects article:hover,
+  .featured-projects .card:hover {
+    transform: translateY(-3px);
+    border-color: var(--gt-gold-medium) !important;
+    box-shadow: 0 14px 34px rgba(0, 48, 87, .12);
+  }
+
+  .featured-projects h3,
+  .featured-projects h2 {
+    letter-spacing: -0.018em;
+    color: var(--gt-navy) !important;
+  }
+
+  /* Publication list and closing section */
+  .selected-publications {
+    border-top: 1px solid rgba(179,163,105,.42);
+  }
+
+  .selected-publications article {
+    border-left: 3px solid transparent;
+    padding-left: .85rem;
+  }
+
+  .selected-publications article:hover {
+    border-left-color: var(--gt-gold);
+  }
+
+  .more-links {
+    border-top: 1px solid rgba(179,163,105,.42);
+    padding-top: 1rem;
+  }
+
+  /* Small selection detail that reinforces the palette without overusing gold. */
+  ::selection {
+    background: var(--gt-gold);
+    color: #111;
+  }
+
+  /* Dark mode: retain high contrast while keeping the same identity. */
+  .dark .research-glance strong,
+  .dark .research-glance h2,
+  .dark .featured-projects h2,
+  .dark .featured-projects h3,
+  .dark .selected-publications h2,
+  .dark .more-links h2 {
+    color: #D8CAA0 !important;
+  }
+
+  .dark main a:not(.btn) { color: #D8CAA0; }
+  .dark main a:not(.btn):hover { color: var(--gt-white); }
+
+  @media (max-width: 768px) {
+    .portfolio-hero { min-height: auto; }
+  }
+</style>
